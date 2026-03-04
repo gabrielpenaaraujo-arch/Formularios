@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Solicitud de Permiso</title>
+<link rel="stylesheet" href="formm4.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Título -->
+    <div class="title">
+        SOLICITUD DE PERMISO
+    </div>
+
+    <!-- Primera fila -->
+    <div class="grid-3">
+
+        <!-- Solicitud -->
+        <div class="box">
+            <div class="box-title">Solicitando</div>
+            <label><input type="checkbox"> Permiso</label>
+            <label><input type="checkbox"> Tarjeta de ID</label>
+            <label><input type="checkbox"> Renovación</label>
+            <label><input type="checkbox"> Reemplazo</label>
+        </div>
+
+        <!-- Identificación -->
+        <div class="box">
+            <div class="box-title">Información de Identificación</div>
+            <div class="row">
+                ¿Licencia de conducir?
+                <label><input type="radio" name="dl"> Sí</label>
+                <label><input type="radio" name="dl"> No</label>
+            </div>
+            <div class="row">
+                ¿Permiso de aprendizaje?
+                <label><input type="radio" name="lp"> Sí</label>
+                <label><input type="radio" name="lp"> No</label>
+            </div>
+            <div class="row">
+                ¿Tarjeta de identificación?
+                <label><input type="radio" name="id"> Sí</label>
+                <label><input type="radio" name="id"> No</label>
+            </div>
+        </div>
+
+        <!-- Foto -->
+        <div class="photo">
+            <img src="me.jpeg" alt="Foto" class="photo-img">
+        </div>
+
+    </div>
+
+    <!-- Información personal -->
+    <div class="box">
+        <div class="box-title">Información Personal</div>
+
+        <div class="row">
+            Apellido <input type="text">
+            Nombre <input type="text">
+        </div>
+
+        <div class="row">
+            Fecha de nacimiento <input type="date">
+            Género
+            <label><input type="radio" name="g"> Masculino</label>
+            <label><input type="radio" name="g"> Femenino</label>
+        </div>
+
+        <div class="row">
+            Nacionalidad <input type="text">
+        </div>
+    </div>
+
+    <!-- Detalles de identificación -->
+    <div class="box">
+        <div class="box-title">Detalles de Identificación</div>
+        <div class="row">
+            Fecha de expiración <input type="date">
+            Tipo de licencia <input type="text">
+            Número de licencia fuera del estado <input type="text">
+        </div>
+    </div>
+
+    <!-- Dos columnas -->
+    <div class="grid-2">
+
+        <div class="box">
+            <div class="box-title">Detalles Personales</div>
+            Estatura <input type="text">
+            Color de ojos <input type="text">
+            Correo electrónico <input type="email">
+            Estado civil:
+            <label><input type="radio" name="s"> Soltero</label>
+            <label><input type="radio" name="s"> Casado</label>
+            <label><input type="radio" name="s"> Divorciado</label>
+        </div>
+
+        <div class="box">
+            <div class="box-title">Detalles de Contacto</div>
+            Teléfono de casa <input type="text">
+            Teléfono móvil <input type="text">
+            Fax <input type="text">
+            Teléfono del trabajo <input type="text">
+        </div>
+
+    </div>
+
+    <!-- Dirección -->
+    <div class="box">
+        <div class="box-title">Dirección donde vives</div>
+        Número de unidad <input type="text">
+        Número de calle <input type="text">
+        Calle <input type="text">
+        Ciudad <input type="text">
+        Estado <input type="text">
+        Código postal <input type="text">
+        País <input type="text">
+    </div>
+
+    <!-- Preguntas -->
+    <div class="box">
+        <div class="box-title">Preguntas de Salud</div>
+
+        <div class="question">
+            ¿Usas lentes o lentes de contacto?
+            <label><input type="radio" name="q1"> Sí</label>
+            <label><input type="radio" name="q1"> No</label>
+        </div>
+
+        <div class="question">
+            ¿Tienes alguna condición médica?
+            <label><input type="radio" name="q2"> Sí</label>
+            <label><input type="radio" name="q2"> No</label>
+        </div>
+
+        <div class="question">
+            ¿Has tenido convulsiones?
+            <label><input type="radio" name="q3"> Sí</label>
+            <label><input type="radio" name="q3"> No</label>
+        </div>
+
+    </div>
+
+    <!-- Firma -->
+    <div class="footer">
+        <div>
+            Términos y condiciones
+        </div>
+
+        <div class="signature">
+            Firma
+            <div class="line"></div>
+            Fecha: <input type="date">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

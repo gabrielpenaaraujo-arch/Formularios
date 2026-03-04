@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+.form-container {
+    width: 800px;
+    margin: auto;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+/* Encabezado */
+.header {
+    background: #f871ed;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    background: #981deb;
+    margin-right: 15px;
+}
+
+.header h1 {
+    margin: 0;
+    color: #372c4a;
+}
+
+.header p {
+    margin: 0;
+    color: #2c4a46;
+}
+
+/* Secciones */
+.section {
+    padding: 20px;
+}
+
+.section-title {
+    font-weight: bold;
+    border-bottom: 3px solid #6f26aa;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: #2c4a46;
+}
+
+.row {
+    margin: 10px 0;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="date"],
+input[type="email"] {
+    border: none;
+    border-bottom: 1px solid #fa6666;
+    width: 300px;
+    outline: none;
+}
+
+/* Líneas para escribir */
+.line {
+    border-bottom: 1px solid #fa6666;
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+/* Firma */
+.firma {
+    text-align: right;
+    margin-top: 40px;
+}
+
+.linea-firma {
+    border-top: 1px solid black;
+    width: 200px;
+    margin-left: auto;
+}
+
+/* Footer */
+.footer {
+    background: #f195ea;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo del footer */
+.logo-footer {
+    height: 45px;
+    object-fit: contain;
+}

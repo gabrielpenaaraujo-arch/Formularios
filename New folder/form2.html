@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Admisión</title>
+    <link rel="stylesheet" href="formm2.css">
+</head>
+<body>
+
+<div class="hoja">
+
+    <!-- Barra lateral izquierda -->
+    <div class="barra-izq">
+        <span>www.yourwebsite.com</span>
+    </div>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>FORMULARIO<br>DE ADMISIÓN</h1>
+        <p class="sub">
+            ¡Bienvenido al proceso de admisión!<br>
+            Plantillas editables de Editor para crear un formulario de paciente o cliente
+        </p>
+        <div class="logo">
+            <img src="large.png" alt="Logo">
+        </div>
+    </header>
+
+    <!-- Sección -->
+    <div class="seccion">DATOS PERSONALES</div>
+
+    <form class="formulario">
+
+        <label>Nombre y apellidos</label>
+        <input type="text" value="JUAN FERNÁNDEZ PÉREZ">
+
+        <div class="fila">
+            <div>
+                <label>Fecha de nacimiento</label>
+                <input type="text" value="26/02/2029">
+            </div>
+            <div>
+                <label>Sexo</label>
+                <div class="radios">
+                    <label><input type="radio" name="sexo"> Masculino</label>
+                    <label><input type="radio" name="sexo"> Femenino</label>
+                </div>
+            </div>
+        </div>
+
+        <label>Número de teléfono</label>
+        <input type="text" value="01234567890">
+
+        <label>Dirección</label>
+        <input type="text" class="resaltado">
+
+        <div class="fila">
+            <div>
+                <label>Ciudad</label>
+                <input type="text" class="resaltado">
+            </div>
+            <div>
+                <label>Región</label>
+                <input type="text" class="resaltado">
+            </div>
+        </div>
+
+        <div class="fila">
+            <div>
+                <label>Código postal</label>
+                <input type="text" class="resaltado">
+            </div>
+            <div>
+                <label>País</label>
+                <input type="text" class="resaltado">
+            </div>
+        </div>
+
+        <label>Correo electrónico</label>
+        <input type="email" class="resaltado">
+
+        <p class="nota">
+            Compruebe que el contenido del formulario contiene correctamente sus datos personales.
+        </p>
+
+        <div class="firma">
+            <span>Firma / Fecha</span>
+            <div class="linea"></div>
+        </div>
+
+    </form>
+
+    <!-- Barra lateral derecha -->
+    <div class="barra-der"></div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e9ecef;
+    padding: 20px;
+}
+
+.container {
+    width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+.title {
+    background: #4f6a7a;
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.box {
+    border: 1px solid #bbb;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+.box-title {
+    background: #4f6a7a;
+    color: white;
+    padding: 5px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    gap: 10px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.photo {
+    border: 2px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+}
+
+.photo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.row {
+    margin: 8px 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    border: 1px solid #aaa;
+    padding: 4px;
+    margin: 5px;
+}
+
+.question {
+    margin: 8px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.signature .line {
+    border-bottom: 2px solid black;
+    width: 200px;
+    margin: 5px 0;
+}
